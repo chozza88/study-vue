@@ -1,0 +1,3 @@
+<template>
+  Root Component
+</template>
